@@ -1,0 +1,124 @@
+Index.html
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Energías Renovables</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f0f4f8;
+            color: #2d3748;
+        }
+        .section {
+            display: none;
+        }
+        .section.active {
+            display: block;
+        }
+    </style>
+</head>
+<body class="p-4 md:p-8 flex flex-col items-center min-h-screen">
+    <div class="w-full max-w-4xl bg-white rounded-3xl shadow-2xl p-6 md:p-10 transform transition-all duration-300">
+        <header class="text-center mb-8">
+            <h1 class="text-4xl md:text-5xl font-extrabold text-green-700">Energías Renovables</h1>
+            <p class="text-sm text-gray-500 mt-2">Una aplicación informativa sobre el futuro de la energía.</p>
+        </header>
+
+        <nav class="flex flex-wrap justify-center space-x-2 md:space-x-4 mb-8">
+            <button id="btn-que-son" class="tab-button bg-green-500 text-white font-semibold py-2 px-4 rounded-full shadow-md hover:bg-green-600 transition-colors mb-2">¿Qué son?</button>
+            <button id="btn-ventajas" class="tab-button bg-gray-200 text-gray-800 font-semibold py-2 px-4 rounded-full shadow-md hover:bg-gray-300 transition-colors mb-2">Ventajas</button>
+            <button id="btn-ejemplos" class="tab-button bg-gray-200 text-gray-800 font-semibold py-2 px-4 rounded-full shadow-md hover:bg-gray-300 transition-colors mb-2">3 Ejemplos</button>
+            <button id="btn-usos" class="tab-button bg-gray-200 text-gray-800 font-semibold py-2 px-4 rounded-full shadow-md hover:bg-gray-300 transition-colors mb-2">Usos en el país</button>
+        </nav>
+
+        <main id="app-container">
+            <!-- Sección: ¿Qué son las energías renovables? -->
+            <section id="que-son" class="section active bg-gray-50 p-6 rounded-2xl shadow-inner">
+                <h2 class="text-3xl font-bold mb-4 text-green-600">¿Qué son las energías renovables?</h2>
+                <p class="text-lg text-gray-700 leading-relaxed">Las energías renovables son aquellas que se obtienen de fuentes naturales que se reponen de forma continua y a un ritmo superior al de su consumo. Estas fuentes no se agotan, lo que las hace una alternativa sostenible a los combustibles fósiles. Incluyen la energía solar, eólica, hidroeléctrica, geotérmica y la biomasa.</p>
+                <div class="mt-6 flex justify-center">
+                    <img src="https://placehold.co/600x400/78c650/ffffff?text=Energ%C3%ADa+Renovable" alt="Representación de energías renovables" class="rounded-lg shadow-md max-w-full h-auto">
+                </div>
+            </section>
+
+            <!-- Sección: Ventajas -->
+            <section id="ventajas" class="section bg-gray-50 p-6 rounded-2xl shadow-inner">
+                <h2 class="text-3xl font-bold mb-4 text-green-600">Ventajas de las energías renovables</h2>
+                <ul class="list-disc list-inside space-y-3 text-lg text-gray-700 leading-relaxed">
+                    <li>**Son respetuosas con el medio ambiente:** No producen emisiones de gases de efecto invernadero ni contaminantes del aire, contribuyendo a la lucha contra el cambio climático.</li>
+                    <li>**Reducen la dependencia energética:** Permiten a los países ser menos dependientes de fuentes de energía importadas, mejorando su seguridad energética.</li>
+                    <li>**Generan empleo local:** Impulsan la creación de empleos en la industria de la instalación, operación y mantenimiento de estas tecnologías.</li>
+                    <li>**Son inagotables:** A diferencia de los combustibles fósiles, provienen de fuentes que se reponen naturalmente, como el sol o el viento.</li>
+                </ul>
+            </section>
+
+            <!-- Sección: 3 Ejemplos -->
+            <section id="ejemplos" class="section bg-gray-50 p-6 rounded-2xl shadow-inner">
+                <h2 class="text-3xl font-bold mb-4 text-green-600">3 Ejemplos de energías renovables</h2>
+                <div class="space-y-6 text-gray-700 leading-relaxed">
+                    <div>
+                        <h3 class="font-bold text-xl mb-2">1. Energía Eólica</h3>
+                        <p>Se obtiene del viento. Los aerogeneradores transforman la energía cinética del viento en electricidad. Es ideal para zonas con vientos constantes.</p>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-xl mb-2">2. Energía Solar</h3>
+                        <p>Se genera a partir de la radiación solar. Los paneles fotovoltaicos convierten la luz solar directamente en electricidad.</p>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-xl mb-2">3. Energía Hidroeléctrica</h3>
+                        <p>Se produce a través de la fuerza del agua. Las presas o embalses utilizan el flujo del agua para mover turbinas que generan electricidad.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Sección: Usos en nuestro país -->
+            <section id="usos" class="section bg-gray-50 p-6 rounded-2xl shadow-inner">
+                <h2 class="text-3xl font-bold mb-4 text-green-600">Ejemplos de usos en nuestro país</h2>
+                <div class="space-y-6 text-gray-700 leading-relaxed">
+                    <div>
+                        <h3 class="font-bold text-xl mb-2">1. Parque Eólico en Coahuila</h3>
+                        <p>El parque eólico de Coahuila es uno de los más grandes de América Latina. Utiliza la fuerza del viento para generar una cantidad significativa de electricidad para miles de hogares, demostrando el potencial eólico de la región.</p>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-xl mb-2">2. Paneles Solares en Guadalajara</h3>
+                        <p>En Guadalajara, hay un creciente número de hogares y empresas que instalan paneles solares en sus techos. Esto no solo reduce el costo de la energía eléctrica, sino que también contribuye a la red nacional con energía limpia.</p>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-xl mb-2">3. Central Hidroeléctrica en Chiapas</h3>
+                        <p>La central hidroeléctrica de Chiapas, la más grande del país, utiliza el caudal del río Grijalva para generar una gran parte de la energía eléctrica nacional, siendo un pilar fundamental en la matriz energética renovable del país.</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script>
+        const tabButtons = document.querySelectorAll('.tab-button');
+        const sections = document.querySelectorAll('.section');
+
+        tabButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                // Remove active classes from all buttons and sections
+                tabButtons.forEach(btn => {
+                    btn.classList.remove('bg-green-500', 'text-white');
+                    btn.classList.add('bg-gray-200', 'text-gray-800');
+                });
+                sections.forEach(sec => sec.classList.remove('active'));
+
+                // Add active classes to the clicked button and corresponding section
+                button.classList.remove('bg-gray-200', 'text-gray-800');
+                button.classList.add('bg-green-500', 'text-white');
+
+                const targetSectionId = button.id.replace('btn-', '');
+                document.getElementById(targetSectionId).classList.add('active');
+            });
+        });
+    </script>
+</body>
+</html>
